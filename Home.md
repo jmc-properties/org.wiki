@@ -7,6 +7,8 @@
 <br/>
 
 # What's in this wiki?
+This wiki is a directory of the business services used and policies. 
+
 
 <br/>
 
