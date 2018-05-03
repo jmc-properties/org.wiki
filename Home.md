@@ -1,6 +1,6 @@
 <br/>
 <br/>
-<img width='100%' style='padding: 20px' src='https://s3.amazonaws.com/jmc-properties/banner.svg' />
+<img width='100%' style='padding: 100px' src='https://s3.amazonaws.com/jmc-properties/banner.svg' />
 
 <br/>
 <br/>
