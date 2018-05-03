@@ -1,3 +1,5 @@
+<br/>
+
 ## Communication Standards
   - 10am-7pm: Regular Inquires chat and call
 
