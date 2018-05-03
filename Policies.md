@@ -1,12 +1,12 @@
 ## Communication Standards
   - 10am-7pm: Regular Inquires chat and call
-## Application process infographic
-## Tenant Screening Process
-## Rental Collection
-## Rent Extension and Late Fees
-## Security Deposit Process
-## Basic Lease Terms ?
-## Pet Policy  
-## Smoking Policy
-## Vacating Tenant Process
-## Turnover Process
+<br/> ## Application process infographic
+<br/> ## Tenant Screening Process
+<br/> ## Rental Collection
+<br/> ## Rent Extension and Late Fees
+<br/> ## Security Deposit Process
+<br/> ## Basic Lease Terms ?
+<br/> ## Pet Policy  
+<br/> ## Smoking Policy
+<br/> ## Vacating Tenant Process
+<br/> ## Turnover Process
