@@ -1,13 +1,12 @@
+<br/>
 <img width='100%' style='padding: 20px' src='https://s3.amazonaws.com/jmc-properties/banner.svg' />
 
 <br/>
 <br/>
-<br/>
 
-<br/>
 
 # What's in this wiki?
-This wiki is a directory of the business services used and policies. 
+This wiki is a directory of the business services used and policies.
 
 
 <br/>
