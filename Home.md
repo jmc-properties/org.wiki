@@ -1,7 +1,6 @@
 <br/>
 <br/>
 <img width='100%' src='https://s3.amazonaws.com/jmc-properties/banner.svg' />
-
 <br/>
 <br/>
 <br/>
