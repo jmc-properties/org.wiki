@@ -1,9 +1,9 @@
-## Online Services
+## Software Services
 
 ![](assets/seed_resized.png) <br/></br> [Checking](https://seed.co) |  ![](assets/smartypig_resized.png) <br/></br> [Savings](https://smartypig.com) |  ![](assets/xero_resized.png) <br/></br> [Payroll + Accts](https://xero.com) | ![](assets/kin_resized.png) <br/></br> [Insurance](https://kin.com) | ![](assets/rocket_lawyer_resized.png) <br/></br> [Legal](https://rocketlawyer.com)
 --- | --- | --- | --- |---
 ![](assets/square_resized.png) <br/></br> **[Point of Sale](https://square.com)** | ![](assets/amazonbiz_resized.png) <br/></br> **[Procurement](https://amazonbusiness.com)** | ![](assets/moo_resized.png) <br/></br> **[Printing](https://moo.com)** | ![](assets/hellosign_resized.png) <br/></br> **[E-Signing](https://hellosign.com)** | ![](assets/faxburner_resized.png) <br/></br> **[Faxing](https://faxburner.com)**
-![](assets/airtable_resized.png) <br/></br> **[Planning](https://airtable.com)** | ![](assets/slack_resized.png) <br/></br> **[Messaging](https://slack.com)** | ![](assets/sketchup_resized.png) <br/></br> **[Home Design](https://sketchup.com)** | ![](assets/mailform_resized.png) <br/></br> **[Postal Mail](https://mailform.io)**
+![](assets/airtable_resized.png) <br/></br> **[Planning](https://airtable.com)** | ![](assets/mailform_resized.png) <br/></br> **[Postal Mail](https://mailform.io)** | ![](assets/slack_resized.png) <br/></br> **[Messaging](https://slack.com)** | ![](assets/homestyler.png) <br/></br> **[Interrior Design](https://homestyler.com)** | ![](assets/figma.png) <br/></br> **[Graphic Design](https://mailform.io)**
 
 <br/>
 
